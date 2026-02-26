@@ -1018,12 +1018,44 @@ body {
 .event-row {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 4px 8px;
+    gap: 8px;
+    padding: 5px 9px;
     border-radius: 999px;
     background: rgba(15, 23, 42, 0.9);
     border: 1px solid rgba(31, 41, 55, 0.9);
     font-size: 11px;
+}
+
+.event-icon-orb {
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 25%, rgba(248, 250, 252, 0.9), rgba(15, 23, 42, 0.85));
+    border: 1px solid rgba(148, 163, 184, 0.6);
+    box-shadow: 0 0 14px rgba(99, 102, 241, 0.5);
+    color: #a5b4fc;
+    flex-shrink: 0;
+}
+
+.event-svg {
+    width: 15px;
+    height: 15px;
+}
+
+.event-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.event-type-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
 }
 
 .event-emoji {

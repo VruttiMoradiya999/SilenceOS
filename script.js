@@ -475,7 +475,20 @@ function addEventRow(db, classification) {
     const row = document.createElement("div");
     row.className = "event-row";
     row.innerHTML = `
-        <span class="event-emoji">${classification.icon}</span>
+        <div class="event-icon-orb">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="event-svg">
+                <path d="M4 9v6h4l5 4V5L8 9H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M16 9.5a3 3 0 010 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M18.5 8a5 5 0 010 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+        </div>
+        <div class="event-body">
+            <div class="event-type-row">
+                <span class="event-emoji">${classification.icon}</span>
+                <span class="event-type">${classification.type}</span>
+            </div>
+            <div class="event-source">${classification.source}</div>
+        </div>
         <span class="risk-pill ${riskClass}">${riskLabel}</span>
     `;
     eventLogEl.appendChild(row);
